@@ -1,0 +1,22 @@
+{
+  "name": "sharaa",
+  "version": "1.0.0",
+  "description": "An AI native Video Editing platform",
+  "license": "ISC",
+  "author": "Aravind",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
